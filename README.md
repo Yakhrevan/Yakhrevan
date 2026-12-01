@@ -2,11 +2,11 @@
 
 <div align="center">
 
-# Yakhrevan
+# Yakhrevan S.
 
-### Junior Robotics Engineer · Mechatronics · ROS 2 · Embedded Systems
+### Robotics & Mechatronics Engineer · ROS 2 · C++/Python · Embedded Systems
 
-*Building across software, electronics, and physical robots.*
+*Developing robot software, embedded controls, and reproducible engineering demos.*
 
 <p>
   <a href="https://yakhrevan.github.io/Yakhrevan-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-1F6FEB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio website" /></a>
@@ -24,6 +24,16 @@
 </div>
 
 ---
+
+## Start here — inspectable engineering work
+
+| Project | What to inspect | Evidence boundary |
+| --- | --- | --- |
+| **[ROS Academy](https://github.com/Yakhrevan/ros-academy)** | [Interactive lessons](https://yakhrevan.github.io/ros-academy/) · [Assessment design](https://github.com/Yakhrevan/ros-academy/blob/main/docs/M3_AUDIT.md) · [CI](https://github.com/Yakhrevan/ros-academy/actions/workflows/deploy.yml) | Browser learning app; does not execute a real ROS 2 graph |
+| **[Robot navigation & control demos](https://github.com/Yakhrevan/Yakhrevan-Portfolio)** | [Navigation lab](https://yakhrevan.github.io/Yakhrevan-Portfolio/?project=navigation-lab) · [Control center](https://yakhrevan.github.io/Yakhrevan-Portfolio/?project=robot-control-center) · [Evidence index](https://github.com/Yakhrevan/Yakhrevan-Portfolio/blob/main/docs/ENGINEERING_CASE_STUDIES.md) | Deterministic browser simulations; no hardware or safety certification |
+| **[ROS 2 Engineering Notebook](https://github.com/Yakhrevan/ros2-robotics-engineering-notebook)** | [Roadmap](https://github.com/Yakhrevan/ros2-robotics-engineering-notebook/blob/main/ROADMAP.md) · [Labs](https://github.com/Yakhrevan/ros2-robotics-engineering-notebook/blob/main/LABS.md) | Technical learning notes and labs, not a production robotics stack |
+
+**For recruiters:** [Portfolio and project case studies](https://yakhrevan.github.io/Yakhrevan-Portfolio/) · [Public repositories](https://github.com/Yakhrevan?tab=repositories)
 
 ## `01 / ABOUT`
 
